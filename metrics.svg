@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 170" role="img" aria-label="3D on the web and mobile" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="308" height="168" rx="12" fill="#0f2a43" stroke="#2f6f9f"/>
+<text x="24" y="82" font-size="44" font-weight="700" fill="#ffffff">130,000+</text>
+<text x="24" y="122" font-size="16" fill="#c5dcee">blocks displayed in a browser</text>
+<rect x="326" y="1" width="308" height="168" rx="12" fill="#0f2a43" stroke="#2f6f9f"/>
+<text x="349" y="82" font-size="44" font-weight="700" fill="#ffffff">0</text>
+<text x="349" y="122" font-size="16" fill="#c5dcee">app installs to view products in AR</text>
+<rect x="651" y="1" width="308" height="168" rx="12" fill="#0f2a43" stroke="#2f6f9f"/>
+<text x="674" y="82" font-size="44" font-weight="700" fill="#ffffff">No LiDAR</text>
+<text x="674" y="122" font-size="16" fill="#c5dcee">3D scans with a regular phone</text>
+</svg>
